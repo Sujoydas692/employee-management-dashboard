@@ -1,0 +1,27 @@
+{
+  "name": "employee-dashboard",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "json-server": "node json-server.cjs",
+    "api": "json-server --watch db.json --port 3000",
+    "dev:full": "concurrently \"npm run dev\" \"npm run api\""
+  },
+  "dependencies": {
+    "@ant-design/icons-vue": "^7.0.1",
+    "ant-design-vue": "^4.0.0-rc.6",
+    "axios": "^1.13.4",
+    "dayjs": "^1.11.19",
+    "vue": "^3.5.24"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.1",
+    "concurrently": "^9.2.1",
+    "json-server": "^0.17.4",
+    "vite": "^7.2.4"
+  }
+}

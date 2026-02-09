@@ -1,0 +1,82 @@
+{
+  "employees": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "department": "Engineering",
+      "role": "Software Engineer",
+      "email": "john.doe@company.com",
+      "joiningDate": "2023-01-15",
+      "status": "Active",
+      "archived": false,
+      "performanceScore": 85
+    },
+    {
+      "id": 2,
+      "name": "Jane Smith",
+      "department": "Marketing",
+      "role": "Marketing Manager",
+      "email": "jane.smith@company.com",
+      "joiningDate": "2022-08-22",
+      "status": "Active",
+      "archived": false,
+      "performanceScore": 92
+    },
+    {
+      "id": 3,
+      "name": "Robert Johnson",
+      "department": "HR",
+      "role": "HR Specialist",
+      "email": "robert.j@company.com",
+      "joiningDate": "2023-03-10",
+      "status": "On Leave",
+      "archived": false,
+      "performanceScore": 78
+    },
+    {
+      "id": 4,
+      "name": "Sarah Williams",
+      "department": "Engineering",
+      "role": "Frontend Developer",
+      "email": "sarah.w@company.com",
+      "joiningDate": "2021-11-05",
+      "status": "Active",
+      "archived": false,
+      "performanceScore": 88
+    },
+    {
+      "name": "Michael Brown",
+      "email": "michael.b@company.com",
+      "department": "Sales",
+      "role": "Sales Executive",
+      "joiningDate": "2020-06-18",
+      "status": "On Leave",
+      "performanceScore": 65,
+      "id": 5,
+      "archived": true,
+      "updatedAt": "2026-02-08T17:46:31.671Z"
+    },
+    {
+      "name": "Subir",
+      "email": "subir@gmail.com",
+      "department": "Engineering",
+      "role": "Developer",
+      "joiningDate": "2025-12-02",
+      "status": "Active",
+      "performanceScore": 79,
+      "archived": false,
+      "createdAt": "2026-02-08T17:47:24.895Z",
+      "updatedAt": "2026-02-08T17:47:24.895Z",
+      "id": 6
+    }
+  ],
+  "preferences": [
+    {
+      "showArchived": false,
+      "currentView": "card",
+      "lastUpdated": "2026-02-08T17:47:02.763Z",
+      "updatedAt": "2026-02-08T17:47:02.931Z",
+      "id": 1
+    }
+  ]
+}
